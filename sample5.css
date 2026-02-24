@@ -1,0 +1,86 @@
+h1{
+    text-align: center;
+    color: rgb(3, 225, 225);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40;
+    text-shadow: 1px 1px 35px ;
+}
+
+
+h2{
+    text-align: center;
+    color: rgb(53, 53, 189);
+    font-size: xx-large;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: aliceblue;
+    border-radius: 20px;
+}
+
+
+
+img{
+    
+    padding-left: 22px;
+    padding-top: 30;
+    
+}
+label{
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-left: 30px;
+    
+}
+    
+    
+
+
+.btn{
+background-image: url(images10.jpg);
+width: 150px;
+ height: 250px;
+border-radius: 15px;
+    margin-top: 20px;
+    margin-left: 40px;
+    display: inline-block;
+    box-shadow: 1px 1px 35px ;
+    transform: translate(10px);
+                                     
+}
+
+.veg{
+    display: inline-block;
+    width: 600px ;
+    height: 250px;
+    margin-left: 80px;
+   
+}
+
+.btn:hover{
+    color: blue;
+}
+
+
+
+body{
+    background-color: orange;
+    border: solid,whitesmoke;
+    border-width: 9px;
+    height: 1000px;
+    
+    
+}
+
+button{
+    border-radius: 20px;
+    background-color: rgb(14, 237, 33);
+    font-weight: bold;
+    font-family:Georgia, 'Times New Roman', Times, serif   ;     
+    width: 100px;
+    height: 30px;
+    margin-left: 25px;
+    border: solid,white;
+
+}
+
+
+
